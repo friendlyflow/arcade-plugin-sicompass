@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Dependencies updated.
+
 ## 0.1.0
 
 The first release: meteor lanes, a game you can play by ear.
